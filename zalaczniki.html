@@ -1,0 +1,1233 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Wprowadzenie do Spring MVC i Thymeleaf na przykładach">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/pl-springmvc-thymeleaf-janv-2015/zalaczniki.html">
+      
+      
+        <link rel="prev" href="studium-przypadku.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>9. Załączniki - Wprowadzenie do Spring MVC i Thymeleaf na przykładach</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Wprowadzenie do Spring MVC i Thymeleaf na przykładach";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#9-zaaczniki" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Wprowadzenie do Spring MVC i Thymeleaf na przykładach" class="md-header__button md-logo" aria-label="Wprowadzenie do Spring MVC i Thymeleaf na przykładach" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Wprowadzenie do Spring MVC i Thymeleaf na przykładach
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              9. Załączniki
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Przełącz na tryb ciemny"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Przełącz na tryb ciemny" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Przełącz na tryb jasny"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Przełącz na tryb jasny" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/pl-springmvc-thymeleaf-janv-2015" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Wprowadzenie do Spring MVC i Thymeleaf na przykładach" class="md-nav__button md-logo" aria-label="Wprowadzenie do Spring MVC i Thymeleaf na przykładach" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Wprowadzenie do Spring MVC i Thymeleaf na przykładach
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/pl-springmvc-thymeleaf-janv-2015" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Witamy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="wprowadzenie.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Wprowadzenie
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="podstawy-programowania-internetowego.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Podstawy programowania internetowego
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="akcje-odpowiedz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Akcje: odpowiedź
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dzialania-model.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Działania: model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="widoki-thymeleaf.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Widoki Thymeleaf
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="walidacja-javascript-po-stronie-klienta.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Walidacja JavaScript po stronie klienta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="wdrozenie-technologii-ajax-w-aplikacji-spring-mvc.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Wdrożenie technologii Ajax w aplikacji Spring MVC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="studium-przypadku.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Studium przypadku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Załączniki
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="zalaczniki.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Załączniki
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#91-instalacja-jdk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1. Instalacja JDK
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#92-instalacja-mavena" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2. Instalacja Mavena
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#93-instalacja-sts-spring-tool-suite" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.3. Instalacja STS (Spring Tool Suite)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#94-instalacja-serwera-tomcat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.4. Instalacja serwera Tomcat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#95-instalacja-wampserver" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.5. Instalacja [WampServer]
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#96-instalacja-wtyczki-chrome-advanced-rest-client" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.6. Instalacja wtyczki Chrome [Advanced Rest Client]
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#97-zarzadzanie-json-w-javie" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.7. Zarządzanie jSON w Javie
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#98-instalacja-webstorm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.8. Instalacja [Webstorm]
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9.8. Instalacja [Webstorm]">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#981-instalacja-nodejs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.8.1. Instalacja [node.js]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#982-instalacja-narzedzia-bower" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.8.2. Instalacja narzędzia [bower]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#983-instalacja-git" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.8.3. Instalacja [Git]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#984-konfiguracja-webstorm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.8.4. Konfiguracja [Webstorm]
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#99-instalacja-emulatora-dla-systemu-android" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.9. Instalacja emulatora dla systemu Android
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><span id="refheading256711779844303" name="refheading256711779844303" class="odt-bookmark-anchor"></span></p>
+<h1 id="9-zaaczniki">9. <span style="color: #365f91">Załączniki</span></h1>
+<p><span style="color: #000000"><span id="refheading1633352067866943" name="refheading1633352067866943" class="odt-bookmark-anchor"></span>Poniżej przedstawiamy instrukcję instalacji narzędzi wykorzystanych w niniejszym dokumencie na komputerach z systemem Windows 7 lub 8.</span></p>
+<p><span id="refheading256713779844303" name="refheading256713779844303" class="odt-bookmark-anchor"></span></p>
+<h2 id="91-instalacja-jdk">9.1. <span style="color: #4f81bd">Instalacja JDK</span></h2>
+<p><span id="refheading472751712028290" name="refheading472751712028290" class="odt-bookmark-anchor"></span>W URL można znaleźć [http://www.oracle.com/technetwork/java/javase/downloads/index.html] (październik 2014 r.), a najnowszą wersję JDK. W dalszej części folder instalacyjny JDK będziemy nazywać &lt;jdk-install&gt;.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000229000001BDF10714D0.png" width="387" height="311" style="display:inline-block; margin:4px;width:10.239cm;height:8.241cm;" class="odt-zoomable" data-zoom-src="images/1000000000000229000001BDF10714D0.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p><span id="refheading256715779844303" name="refheading256715779844303" class="odt-bookmark-anchor"></span></p>
+<h2 id="92-instalacja-mavena">9.2. <span style="color: #4f81bd">Instalacja Mavena</span></h2>
+<p><span id="refheading463261712028290" name="refheading463261712028290" class="odt-bookmark-anchor"></span>Maven to narzędzie do zarządzania zależnościami projektu Java i nie tylko. Jest dostępne w URL oraz [http://maven.apache.org/download.cgi].</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000269000000BB1072BA49.png" width="432" height="131" style="display:inline-block; margin:4px;width:11.419cm;height:3.461cm;" class="odt-zoomable" data-zoom-src="images/1000000000000269000000BB1072BA49.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Pobierz i rozpakuj archiwum. Folder instalacyjny Mavena nazwiemy &lt;maven-install&gt;.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000018C00000112B26E74FC.png" width="198" height="137" style="display:inline-block; margin:4px;width:5.239cm;height:3.625cm;" class="odt-zoomable" data-zoom-src="images/100000000000018C00000112B26E74FC.png" /></td></tr></table>
+
+<ul>
+  <li>W pliku [1] plik [conf / settings.xml] konfiguruje Maven;
+  </li>
+</ul>
+
+<p>Znajdują się w nim następujące wiersze:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- localRepository</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   | The path to the local repository maven will use to store artifacts.</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   |</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   | Default: ${user.home}/.m2/repository</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  &lt;localRepository&gt;/path/to/local/repo&lt;/localRepository&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">--&gt;</span></span>
+</code></pre></div>
+
+<p>Domyślna wartość w wierszu 4, jeśli tak jak u mnie wasz {user.home} ma spację w ścieżce (na przykład [C:\Users\Serge Tahé]), może stanowić problem dla niektórych programów, w tym IntellijIDEA. W takim przypadku należy wpisać coś w rodzaju:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">&lt;!-- localRepository</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   | The path to the local repository maven will use to store artifacts.</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   |</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">   | Default: ${user.home}/.m2/repository</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  &lt;localRepository&gt;/path/to/local/repo&lt;/localRepository&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">localRepository</span><span style="color:#008080">&gt;</span><span style="background-color:#ff950e;color:#000000">D:\Programs\devjava\maven\.m2\repository</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">localRepository</span><span style="color:#008080">&gt;</span></span></span>
+</code></pre></div>
+
+<p>i w wierszu 7 należy unikać ścieżki zawierającej spacje.</p>
+<p><span id="refheading179816779844303" name="refheading179816779844303" class="odt-bookmark-anchor"></span></p>
+<h2 id="93-instalacja-sts-spring-tool-suite">9.3. <span style="color: #4f81bd">Instalacja STS (Spring Tool Suite)</span></h2>
+<p><span id="refheading1633372067866943" name="refheading1633372067866943" class="odt-bookmark-anchor"></span>Zainstalujemy <strong>SpringSource Tool Suite</strong> [http://www.springsource.com/developer/sts], czyli środowisko Eclipse wyposażone w liczne wtyczki związane z frameworkiem Spring, a także z preinstalowaną konfiguracją Maven.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000048C0000021C5194E00F.png" width="582" height="270" style="display:inline-block; margin:4px;width:15.399cm;height:7.144cm;" class="odt-zoomable" data-zoom-src="images/100000000000048C0000021C5194E00F.png" /></td></tr></table>
+
+<ul>
+  <li>przejdź na stronę <b>zestawu narzędzi SpringSource</b> (STS) [1], aby pobrać aktualną wersję STS [2A] [2B],
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004C500000118202EF169.png" width="611" height="140" style="display:inline-block; margin:4px;width:16.154cm;height:3.704cm;" class="odt-zoomable" data-zoom-src="images/10000000000004C500000118202EF169.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000055200000244714F08D4.png" width="680" height="290" style="display:inline-block; margin:4px;width:17.999cm;height:7.664cm;" class="odt-zoomable" data-zoom-src="images/100000000000055200000244714F08D4.png" /></td></tr></table>
+
+<ul>
+  <li>pobrany plik jest instalatorem, który tworzy drzewo plików [3A] [3B]. W [4] uruchamia się plik wykonywalny,
+  </li>
+  <li>w pliku [5] wyświetla się okno robocze programu IDE po zamknięciu okna powitalnego. W pliku [6] wyświetla się okno serwerów aplikacji,
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000020B0000009CEAFE8AE7.png" width="262" height="78" style="display:inline-block; margin:4px;width:6.92cm;height:2.064cm;" class="odt-zoomable" data-zoom-src="images/100000000000020B0000009CEAFE8AE7.png" /></td></tr></table>
+
+<ul>
+  <li>w [7] wyświetla się okno serwerów. Zarejestrowano jeden serwer. Jest to serwer VMware zgodny z Tomcatem.
+  </li>
+</ul>
+
+<p>Należy wskazać w STS katalog instalacyjny Mavena:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000005480000021C0CD032C3.png" width="676" height="270" style="display:inline-block; margin:4px;width:17.886cm;height:7.144cm;" class="odt-zoomable" data-zoom-src="images/10000000000005480000021C0CD032C3.png" /></td></tr></table>
+
+<ul>
+  <li>w [1-2] konfiguruje się STS;
+  </li>
+  <li>w [3-4] dodaje się nową instalację Mavena;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000005370000021C003F3CE0.png" width="668" height="270" style="display:inline-block; margin:4px;width:17.662cm;height:7.144cm;" class="odt-zoomable" data-zoom-src="images/10000000000005370000021C003F3CE0.png" /></td></tr></table>
+
+<ul>
+  <li>w polu [5] należy wskazać katalog instalacyjny Mavena;
+  </li>
+  <li>w [6] zamyka się kreatora;
+  </li>
+  <li>w [7] ustawia się nową instalację Maven jako instalację domyślną;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000037400000304D3A11D58.png" width="442" height="386" style="display:inline-block; margin:4px;width:11.695cm;height:10.213cm;" class="odt-zoomable" data-zoom-src="images/100000000000037400000304D3A11D58.png" /></td></tr></table>
+
+<ul>
+  <li>w [8-9] sprawdzamy lokalny repozytorium Mavena, czyli folder, w którym będą umieszczane pobrane zależności oraz w którym STS umieści wygenerowane artefakty;
+  </li>
+</ul>
+
+<p><span id="refheading256717779844303" name="refheading256717779844303" class="odt-bookmark-anchor"></span></p>
+<h2 id="94-instalacja-serwera-tomcat">9.4. <span style="color: #4f81bd">Instalacja serwera Tomcat</span></h2>
+<p>Serwery Tomcat są dostępne pod adresem URL [http://tomcat.apache.org/download-80.cgi]. Przykłady zawarte w niniejszym dokumencie zostały przetestowane z wersją 8.0.9 dostępną pod adresem URL [http://archive.apache.org/dist/tomcat/tomcat-8/v8.0.9/bin/].</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000472000001C117418743.png" width="569" height="225" style="display:inline-block; margin:4px;width:15.055cm;height:5.941cm;" class="odt-zoomable" data-zoom-src="images/1000000000000472000001C117418743.png" /></td></tr></table>
+
+<p>Należy pobrać plik ZIP odpowiedni dla danego stanowiska pracy: [1]. Po rozpakowaniu otrzymujemy strukturę katalogów [2]. Następnie można dodać ten serwer do listy serwerów STS:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003E2000002C7DCD7D3AC.png" width="497" height="356" style="display:inline-block; margin:4px;width:13.15cm;height:9.407cm;" class="odt-zoomable" data-zoom-src="images/10000000000003E2000002C7DCD7D3AC.png" /></td></tr></table>
+
+<ul>
+  <li>w [1-3] dodajemy nowy serwer do STS; (aby wyświetlić okno serwerów, należy wybrać: Window / Show view / Other / Server / Servers);
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000521000001EA75FE7CCC.png" width="657" height="245" style="display:inline-block; margin:4px;width:17.371cm;height:6.482cm;" class="odt-zoomable" data-zoom-src="images/1000000000000521000001EA75FE7CCC.png" /></td></tr></table>
+
+<ul>
+  <li>w pliku [5] wybierz serwer Tomcat 8;
+  </li>
+  <li>w [6] nadać nazwę temu serwerowi;
+  </li>
+  <li>w polu [8] należy wskazać folder instalacyjny wcześniej pobranego serwera Tomcat;
+  </li>
+  <li>w [9] – nowy serwer;
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000536000002195B1731A7.png" width="667" height="269" style="display:inline-block; margin:4px;width:17.648cm;height:7.105cm;" class="odt-zoomable" data-zoom-src="images/1000000000000536000002195B1731A7.png" /></td></tr></table>
+
+<ul>
+  <li>w [11-12] uruchom serwer Tomcat 8;
+  </li>
+  <li>w [13-14] – okno logów;
+  </li>
+  <li>w [15], aby go zatrzymać;
+  </li>
+</ul>
+
+<p><span id="refheading256719779844303" name="refheading256719779844303" class="odt-bookmark-anchor"></span></p>
+<h2 id="95-instalacja-wampserver">9.5. <span style="color: #4f81bd">Instalacja [WampServer]</span></h2>
+<p><span id="refheading78368566070260" name="refheading78368566070260" class="odt-bookmark-anchor"></span>[WampServer] to<span id="wampserver" name="wampserver" class="odt-bookmark-anchor"></span> zestaw oprogramowania do tworzenia aplikacji w PHP / MySQL / Apache na komputerze z systemem Windows. Będziemy go używać wyłącznie do obsługi SGBD i MySQL.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000504000001B8858E2AC6.png" width="642" height="220" style="display:inline-block; margin:4px;width:16.986cm;height:5.821cm;" class="odt-zoomable" data-zoom-src="images/1000000000000504000001B8858E2AC6.png" /></td></tr></table>
+
+<ul>
+  <li>na stronie [WampServer] [1] należy wybrać odpowiednią wersję [2],
+  </li>
+  <li>pobrany plik wykonywalny jest instalatorem. Podczas instalacji wymagane jest podanie różnych informacji. Nie dotyczą one MySQL. Można je zatem pominąć. Po zakończeniu instalacji wyświetla się okno [3]. Uruchamia się [WampServer],
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000241000001B29F9F0384.png" width="289" height="217" style="display:inline-block; margin:4px;width:7.634cm;height:5.741cm;" class="odt-zoomable" data-zoom-src="images/1000000000000241000001B29F9F0384.png" /></td></tr></table>
+
+<ul>
+  <li>w [4], ikona [WampServer] zostanie umieszczona na pasku zadań w prawym dolnym rogu ekranu [4],
+  </li>
+  <li>po kliknięciu na nią wyświetla się menu [5]. Umożliwia ono zarządzanie serwerem Apache oraz SGBD i MySQL. Aby nim zarządzać, należy skorzystać z opcji [PhpPmyAdmin],
+  </li>
+  <li>po czym pojawia się poniższe okno,
+  </li>
+</ul>
+
+<p><img src="images/10000000000003C600000186DE03B7E4.png" width="670" height="270" style="width:17.729cm;height:7.156cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003C600000186DE03B7E4.png" /></p>
+<p>W tym miejscu nie będziemy szczegółowo omawiać korzystania z [PhpMyAdmin]. Dokument zawiera informacje, które należy znać w razie potrzeby.</p>
+<p><span id="refheading179814779844303" name="refheading179814779844303" class="odt-bookmark-anchor"></span></p>
+<h2 id="96-instalacja-wtyczki-chrome-advanced-rest-client">9.6. <span style="color: #4f81bd">Instalacja wtyczki Chrome [Advanced Rest Client]</span></h2>
+<p><span id="refheading2334521890746156" name="refheading2334521890746156" class="odt-bookmark-anchor"></span>W niniejszym dokumencie korzystamy z przeglądarki <strong>Chrome</strong> firmy Google (<a href="http://www.google.fr/intl/fr/chrome/browser/"><u><span style="color: #0563c1">http://www.google.fr/intl/fr/chrome/browser/</span></u></a>). Dodamy do niej rozszerzenie [Advanced Rest Client]. Można to zrobić w następujący sposób:</p>
+<p><span id="advanced-rest-client1" name="advanced-rest-client1" class="odt-bookmark-anchor"></span></p>
+<ul>
+  <li>wejść na stronę [Google Web store] (<a href="https://chrome.google.com/webstore"><u><span style="color: #0563c1">https://chrome.google.com/webstore</span></u></a>) w przeglądarce Chrome;
+  </li>
+  <li>wyszukaj aplikację [Advanced Rest Client]:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001B0000000D21DA44C58.png" width="302" height="147" style="display:inline-block; margin:4px;width:7.999cm;height:3.889cm;" class="odt-zoomable" data-zoom-src="images/10000000000001B0000000D21DA44C58.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<ul>
+  <li>aplikacja jest wtedy dostępna do pobrania:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003BB000000AE1112526C.png" width="661" height="120" style="display:inline-block; margin:4px;width:17.48cm;height:3.184cm;" class="odt-zoomable" data-zoom-src="images/10000000000003BB000000AE1112526C.png" /></td></tr></table>
+
+<ul>
+  <li>aby ją pobrać, należy utworzyć konto Google. Aplikacja [Google Web Store] prosi następnie o potwierdzenie [1]:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000050900000222BD991AFC.png" width="645" height="273" style="display:inline-block; margin:4px;width:17.053cm;height:7.223cm;" class="odt-zoomable" data-zoom-src="images/100000000000050900000222BD991AFC.png" /></td></tr></table>
+
+<ul>
+  <li>W [2] dodane rozszerzenie jest dostępne w opcji [Applications] [3]. Opcja ta jest wyświetlana na każdej nowej karcie, którą tworzysz (CTRL-T) w przeglądarce.
+  </li>
+</ul>
+
+<p><span id="refheading191922103626402" name="refheading191922103626402" class="odt-bookmark-anchor"></span>
+<span id="json" name="json" class="odt-bookmark-anchor"></span></p>
+<h2 id="97-zarzadzanie-json-w-javie">9.7. <span style="color: #4f81bd"><strong>Zarządzanie jSON</strong> <strong>w Javie</strong></span></h2>
+<p>W sposób niezauważalny dla programisty framework [Spring MVC] korzysta z biblioteki jSON [Jackson]. Aby zilustrować, czym jest jSON (JavaScript Object Notation), przedstawiamy tutaj program, który serializuje obiekty do formatu jSON oraz wykonuje odwrotną operację, deserializując wygenerowane ciągi znaków jSON w celu odtworzenia pierwotnych obiektów.</p>
+<p>Biblioteka „Jackson” umożliwia utworzenie:</p>
+<ul>
+  <li>ciągu znaków jSON dla obiektu: <i>new ObjectMapper().writeValueAsString(object)</i>;
+  </li>
+  <li>obiektu na podstawie ciągu znaków jSON: <i>new ObjectMapper().readValue(jsonString, Object.class)</i>.
+  </li>
+</ul>
+
+<p>Obie metody mogą wywołać błąd <em>IOException</em>. Oto przykład.</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000D5000000EFB3DEB6F9.png" width="149" height="167" style="display:inline-block; margin:4px;width:3.941cm;height:4.431cm;" class="odt-zoomable" data-zoom-src="images/10000000000000D5000000EFB3DEB6F9.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>Powyższy projekt to projekt Maven zawierający następujący plik [pom.xml]:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;?</span><span style="color:#3f7f7f">xml</span> <span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;1.0&quot;</span> <span style="color:#7f007f">encoding</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#008080">?&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">project</span> <span style="color:#7f007f">xmlns</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;http://maven.apache.org/POM/4.0.0&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#7f007f">xmlns:xsi</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;http://www.w3.org/2001/XMLSchema-instance&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">         <span style="color:#7f007f">xsi:schemaLocation</span><span style="color:#000000">=</span><span style="font-style:italic;color:#2a00ff">&quot;http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd&quot;</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">modelVersion</span><span style="color:#008080">&gt;</span><span style="color:#000000">4.0.0</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">modelVersion</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span><span style="color:#000000">istia.st.pam</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span><span style="color:#000000">json</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span><span style="color:#000000">1.0-SNAPSHOT</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span><span style="color:#000000">com.fasterxml.jackson.core</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span><span style="color:#000000">jackson-databind</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span><span style="color:#000000">2.3.3</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">project</span><span style="color:#008080">&gt;</span></span></span>
+</code></pre></div>
+
+<ul>
+  <li>wiersze 12–16: zależność, która wprowadza bibliotekę „Jackson”;
+  </li>
+</ul>
+
+<p>Klasa [Personne] wygląda następująco:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> istia.st.json;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Personne {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// dane</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String nom;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> String prenom;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> age;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// producenci</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Personne() {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Personne(String nom, String prénom, </span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> âge) {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.nom = nom;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.prenom = prénom;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">this</span><span style="color:#000000">.age = âge;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// podpis</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> String toString() {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="font-weight:bold;color:#7f0055">return</span><span style="color:#000000"> String.format(</span><span style="color:#2a00ff">&quot;Personne[%s, %s, %d]&quot;</span><span style="color:#000000">, nom, prenom, age);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// metody pobierające i ustawiające</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+</code></pre></div>
+
+<p>Klasa [Main] ma następującą postać:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">package</span><span style="color:#000000"> istia.st.json;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> com.fasterxml.jackson.databind.ObjectMapper;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.io.IOException;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.util.HashMap;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">import</span><span style="color:#000000"> java.util.Map;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Main {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// narzędzie do serializacji / deserializacji</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">static</span><span style="color:#000000"> ObjectMapper mapper = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> ObjectMapper();</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">static</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">void</span><span style="color:#000000"> main(String[] args) </span><span style="font-weight:bold;color:#7f0055">throws</span><span style="color:#000000"> IOException {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// tworzenie osoby</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Personne paul = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Personne(</span><span style="color:#2a00ff">&quot;Denis&quot;</span><span style="color:#000000">, </span><span style="color:#2a00ff">&quot;Paul&quot;</span><span style="color:#000000">, 40);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// wyświetlanie jSON</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    String json = mapper.writeValueAsString(paul);</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;Json=&quot;</span><span style="color:#000000"> + json);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// instancjonowanie obiektu Personne na podstawie JSON</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Personne p = mapper.readValue(json, Personne.</span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000">);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// wyświetlanie osoby</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;Personne=&quot;</span><span style="color:#000000"> + p);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// tabela</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Personne virginie = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Personne(</span><span style="color:#2a00ff">&quot;Radot&quot;</span><span style="color:#000000">, </span><span style="color:#2a00ff">&quot;Virginie&quot;</span><span style="color:#000000">, 20);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Personne[] personnes = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Personne[]{paul, virginie};</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// wyświetlanie JSON</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    json = mapper.writeValueAsString(personnes);</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;Json personnes=&quot;</span><span style="color:#000000"> + json);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// słownik</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    Map&lt;String, Personne&gt; hpersonnes = </span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> HashMap&lt;String, Personne&gt;();</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    hpersonnes.put(</span><span style="color:#2a00ff">&quot;1&quot;</span><span style="color:#000000">, paul);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    hpersonnes.put(</span><span style="color:#2a00ff">&quot;2&quot;</span><span style="color:#000000">, virginie);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// wyświetlanie JSON</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    json = mapper.writeValueAsString(hpersonnes);</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    System.out.println(</span><span style="color:#2a00ff">&quot;Json hpersonnes=&quot;</span><span style="color:#000000"> + json);</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+</code></pre></div>
+
+<p>Wywołanie tej klasy powoduje wyświetlenie na ekranie następującego tekstu:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<span class="normal"><a href="#__codelineno-0-2">2</a></span>
+<span class="normal"><a href="#__codelineno-0-3">3</a></span>
+<span class="normal"><a href="#__codelineno-0-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a>Json={&quot;nom&quot;:&quot;Denis&quot;,&quot;prenom&quot;:&quot;Paul&quot;,&quot;age&quot;:40}
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a>Personne=Personne[Denis, Paul, 40]
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a>Json personnes=[{&quot;nom&quot;:&quot;Denis&quot;,&quot;prenom&quot;:&quot;Paul&quot;,&quot;age&quot;:40},{&quot;nom&quot;:&quot;Radot&quot;,&quot;prenom&quot;:&quot;Virginie&quot;,&quot;age&quot;:20}]
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a>Json hpersonnes={&quot;2&quot;:{&quot;nom&quot;:&quot;Radot&quot;,&quot;prenom&quot;:&quot;Virginie&quot;,&quot;age&quot;:20},&quot;1&quot;:{&quot;nom&quot;:&quot;Denis&quot;,&quot;prenom&quot;:&quot;Paul&quot;,&quot;age&quot;:40}}
+</code></pre></div></td></tr></table></div>
+<p>Z przykładu należy zapamiętać:</p>
+<ul>
+  <li>obiekt [ObjectMapper] niezbędny do transformacji jSON / Object: wiersz 11;
+  </li>
+  <li>transformację [Personne] --&gt; jSON: wiersz 17;
+  </li>
+  <li>transformację jSON → [Personne]: wiersz 20;
+  </li>
+  <li>wyjątek [IOException] wygenerowany przez obie metody: wiersz 13.
+  </li>
+</ul>
+
+<p><span id="refheading2462611020423450" name="refheading2462611020423450" class="odt-bookmark-anchor"></span></p>
+<h2 id="98-instalacja-webstorm">9.8. <span style="color: #4f81bd">Instalacja [Webstorm]</span></h2>
+<p><span style="color: #000000"><span id="refheading1633392067866943" name="refheading1633392067866943" class="odt-bookmark-anchor"></span>[WebStorm] (WS) jest wersją IDE opartą na JetBrains, służącą do tworzenia aplikacji HTML / CSS / JS. Okazało się, że idealnie nadaje się do tworzenia aplikacji w Angularze. Strona pobierania to [http://www.jetbrains.com/webstorm/download/]. Jest to wersja płatna IDE, ale można pobrać 30-dniową wersję próbną. Dostępne są niedrogie wersje osobiste i studenckie.</span></p>
+<p><span style="color: #000000">Aby zainstalować biblioteki JS w aplikacji, WS wykorzystuje narzędzie o nazwie [bower]. Narzędzie to jest modułem programu [node.js], który stanowi zbiór bibliotek JS. Ponadto biblioteki JS są pobierane z serwisu Git, co wymaga zainstalowania klienta Git na komputerze, z którego odbywa się pobieranie.</span></p>
+<p><span id="refheading2471091020423450" name="refheading2471091020423450" class="odt-bookmark-anchor"></span></p>
+<h3 id="981-instalacja-nodejs">9.8.1. <span style="color: #4f81bd">Instalacja [node.js]</span></h3>
+<p><span style="color: #000000"><span id="refheading1633412067866943" name="refheading1633412067866943" class="odt-bookmark-anchor"></span>Stroną pobierania [node.js] jest [http://nodejs.org/]. Pobierz instalator, a następnie uruchom go. Na razie nie trzeba robić nic więcej.</span></p>
+<p><span id="refheading2471111020423450" name="refheading2471111020423450" class="odt-bookmark-anchor"></span></p>
+<h3 id="982-instalacja-narzedzia-bower">9.8.2. <span style="color: #4f81bd">Instalacja narzędzia [bower]</span></h3>
+<p><span style="color: #000000"><span id="refheading1633432067866943" name="refheading1633432067866943" class="odt-bookmark-anchor"></span>Instalację narzędzia [bower], które umożliwi pobieranie bibliotek JavaScript, można przeprowadzić na różne sposoby. My wykonamy ją z poziomu konsoli:</span></p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
+<span class="odt-code-line"><span class="odt-code-line-content">C:\Users\Serge Tahé&gt;<span style="color:#ff3333">npm install -g bower</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">C:\Users\Serge Tahé\AppData\Roaming\npm\bower -&gt; C:\Users\Serge Tahé\AppData\Roaming\npm\node_modules\bower\bin\bower</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">bower@1.3.7 C:\Users\Serge Tahé\AppData\Roaming\npm\node_modules\bower</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">├── stringify-object@0.2.1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">├── is-root@0.1.0</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">├── junk@0.3.0</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">├── insight@0.3.1 (object-assign@0.1.2, async@0.2.10, lodash.debounce@2.4.1, req</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">uest@2.27.0, configstore@0.2.3, inquirer@0.4.1)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">├── mout@0.9.1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">└── inquirer@0.5.1 (readline2@0.1.0, mute-stream@0.0.4, through@2.3.4, async@0.8</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">.0, lodash@2.4.1, cli-color@0.3.2)</span></span>
+</code></pre></div>
+
+<ul>
+  <li><span style="color: #000000">wiersz 1: polecenie [node.js], które instaluje moduł [bower]. Aby polecenie zadziałało, plik wykonywalny [npm] musi znajdować się w katalogu PATH na komputerze (patrz poniższy akapit);</span>
+  </li>
+</ul>
+
+<p><span id="refheading2471131020423450" name="refheading2471131020423450" class="odt-bookmark-anchor"></span></p>
+<h3 id="983-instalacja-git">9.8.3. <span style="color: #4f81bd">Instalacja [Git]</span></h3>
+<p><span style="color: #000000"><span id="refheading1633452067866943" name="refheading1633452067866943" class="odt-bookmark-anchor"></span>Git to system do zarządzania wersjami oprogramowania. Istnieje wersja dla systemu Windows o nazwie [msysgit], dostępna w URL i [http://msysgit.github.io/]. Nie będziemy używać [msysgit] do zarządzania wersjami naszej aplikacji, a jedynie do pobierania bibliotek JS znajdujących się na stronach typu [https://github.com], które wymagają protokołuspecjalnego protokołu dostępu, który jest dostarczany przez klienta [msysgit]</span></p>
+<p><span style="color: #000000">Asystent instalacji proponuje różne etapy, w tym następujące:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001D1000000F3D98AAFA0.png" width="327" height="170" style="display:inline-block; margin:4px;width:8.64cm;height:4.5cm;" class="odt-zoomable" data-zoom-src="images/10000000000001D1000000F3D98AAFA0.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001AE000000E12ECC76E3.png" width="301" height="158" style="display:inline-block; margin:4px;width:7.96cm;height:4.17cm;" class="odt-zoomable" data-zoom-src="images/10000000000001AE000000E12ECC76E3.png" /></td></tr></table>
+
+<p><span style="color: #000000">W pozostałych etapach instalacji można zaakceptować proponowane wartości domyślne.</span></p>
+<p><span style="color: #000000">Po zakończeniu instalacji Git należy sprawdzić, czy plik wykonywalny znajduje się w katalogu PATH na komputerze: [Panneau de configuration / Système et sécurité / Système / Paramètres systèmes avancés]:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000018C000001DAAECF1C48.png" width="277" height="332" style="display:inline-block; margin:4px;width:7.331cm;height:8.781cm;" class="odt-zoomable" data-zoom-src="images/100000000000018C000001DAAECF1C48.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000016A000000A2C58A797A.png" width="253" height="113" style="display:inline-block; margin:4px;width:6.699cm;height:3cm;" class="odt-zoomable" data-zoom-src="images/100000000000016A000000A2C58A797A.png" /></td></tr></table>
+
+<p><span style="color: #000000">Zmienna PATH wygląda następująco:</span></p>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">D:\Programs\devjava\java\jdk1.7.0\bin;D:\Programs\ActivePerl\Perl64\site\bin;D:\Programs\ActivePerl\Perl64\bin;D:\Programs\sgbd\OracleXE\app\oracle\product\11.2.0\client;D:\Programs\sgbd\OracleXE\app\oracle\product\11.2.0\client\bin;D:\Programs\sgbd\OracleXE\app\oracle\product\11.2.0\server\bin;...;<span style="color:#ff3333">D:\Programs\javascript\node.js\;D:\Programs\utilitaires\Git\cmd</span></span></span>
+</code></pre></div>
+
+<p><span style="color: #000000">Sprawdź, czy:</span></p>
+<ul>
+  <li><span style="color: #000000">ścieżka do folderu instalacyjnego [node.js] jest prawidłowa (tutaj </span><span style="color: #ff3333">D:\Programs\javascript\node.js</span><span style="color: #000000">);</span>
+  </li>
+  <li><span style="color: #000000">czy podano ścieżkę do pliku wykonywalnego klienta Git (w tym przypadku </span><span style="color: #ff3333">D:\Programs\utilitaires\Git\cmd</span><span style="color: #000000">);</span>
+  </li>
+</ul>
+
+<p><span id="refheading2471151020423450" name="refheading2471151020423450" class="odt-bookmark-anchor"></span></p>
+<h3 id="984-konfiguracja-webstorm">9.8.4. <span style="color: #4f81bd">Konfiguracja [Webstorm]</span></h3>
+<p><span style="color: #000000"><span id="refheading1633472067866943" name="refheading1633472067866943" class="odt-bookmark-anchor"></span>Sprawdźmy teraz konfigurację [Webstorm]</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000023F000001D0C3812AD7.png" width="327" height="263" style="display:inline-block; margin:4px;width:8.64cm;height:6.971cm;" class="odt-zoomable" data-zoom-src="images/100000000000023F000001D0C3812AD7.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000139000000EE0387A516.png" width="219" height="167" style="display:inline-block; margin:4px;width:5.791cm;height:4.41cm;" class="odt-zoomable" data-zoom-src="images/1000000000000139000000EE0387A516.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000533000001D872716BAF.png" width="666" height="236" style="display:inline-block; margin:4px;width:17.609cm;height:6.244cm;" class="odt-zoomable" data-zoom-src="images/1000000000000533000001D872716BAF.png" /></td></tr></table>
+
+<p><span style="color: #000000">Powyżej wybierz opcję [1]. Lista już zainstalowanych modułów [node.js] pojawia się w [2]. Lista ta powinna zawierać wyłącznie wiersz [3] modułu [bower], jeśli postępowano zgodnie z poprzednią procedurą instalacji.</span></p>
+<p><span id="refheading2503261296810485" name="refheading2503261296810485" class="odt-bookmark-anchor"></span></p>
+<h2 id="99-instalacja-emulatora-dla-systemu-android">9.9. <span style="color: #4f81bd">Instalacja emulatora dla systemu Android</span></h2>
+<p><span id="refheading454551405398942" name="refheading454551405398942" class="odt-bookmark-anchor"></span>Emulatory dostarczane wraz z SDK dla systemu Android działają wolno, co zniechęca do ich używania. Firma [Genymotion] oferuje znacznie wydajniejszy emulator. Jest on dostępny na stronie URL [https://cloud.genymotion.com/page/launchpad/download/] </p>
+<p>(luty 2014 r.).</p>
+<p>Aby uzyskać wersję do użytku osobistego, należy się zarejestrować. Pobierz produkt [Genymotion] wraz z maszyną wirtualną VirtualBox;</p>
+<p><img src="images/10000000000002D9000000C41915058C.png" width="510" height="137" style="width:13.501cm;height:3.63cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D9000000C41915058C.png" /></p>
+<p>Zainstaluj, a następnie uruchom [Genymotion]. Następnie pobierz obraz dla tabletu lub telefonu:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000005310000017E3344E618.png" width="665" height="191" style="display:inline-block; margin:4px;width:17.582cm;height:5.054cm;" class="odt-zoomable" data-zoom-src="images/10000000000005310000017E3344E618.png" /></td></tr></table>
+
+<ul>
+  <li>w [1] dodaj urządzenie wirtualne;
+  </li>
+  <li>w [2] wybierz jedno lub więcej urządzeń do zainstalowania. Możesz zawęzić wyświetlaną listę, określając żądaną wersję Androida ([3]) oraz model urządzenia ([4]);
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000022900000194343E06BE.png" width="277" height="202" style="display:inline-block; margin:4px;width:7.317cm;height:5.345cm;" class="odt-zoomable" data-zoom-src="images/100000000000022900000194343E06BE.png" /></td></tr></table>
+
+<ul>
+  <li><span style="color: #000000">po zakończeniu pobierania otrzymasz w [5] listę dostępnych terminali wirtualnych, na których możesz testować swoje aplikacje na Androida;</span>
+  </li>
+</ul>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Ten kurs-samouczek, napisany przez <strong>Serge'a Tahé</strong>, jest udostępniany publicznie na warunkach licencji
+        <em>Creative Commons Uznanie autorstwa – Bez wykorzystania komercyjnego –
+        Na tych samych warunkach 3.0 bez zmian</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
